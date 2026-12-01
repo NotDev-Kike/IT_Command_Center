@@ -1,0 +1,3 @@
+-r requirements.txt
+flet[cli]==0.28.3
+pyinstaller>=6.21,<7
